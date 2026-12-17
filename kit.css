@@ -1,0 +1,1 @@
+.hero{min-height:100svh}.hero-art img{object-fit:cover}.review-copy{white-space:pre-line}.wordmark{display:grid;width:auto}.hero:not(:has(.hero-art)){background:linear-gradient(120deg,#121212,#303334)}
